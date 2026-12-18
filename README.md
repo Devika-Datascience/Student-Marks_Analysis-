@@ -1,2 +1,2 @@
-# Student-Marks_Analysis-
+# Student-Marks-Analysis
 Student academic performance analysis using python
